@@ -1,0 +1,70 @@
+ISM2411 Capstone - Retail Sales Analysis
+Author: Rocco Camacho
+
+Section 1 - Initial Data Inspection
+
+
+orginal dataset 5000 rows and 6 columns 
+17 mssing order dates 
+134 missing region values
+107 missing quantity values 
+Unit price and order date sotred as strings
+maximum quantity of 9,999 compared to 2
+possibly innacurate revenue calculations if left uncleaned
+
+Section 2 - Data cleaning
+orginal records 5,000 
+cleaned records 4,792
+total records removed 208
+THere was 40 duplicate rows before cleaning now there are 0
+orginally 107 missing quantites, now 0
+Before maximum quantity was 9,999 now its 60
+unit price type was strings, now the unit price type is floats
+The order date type was also strings now its datetime
+Average quantity sold dropped down by 6 items after cleaning from 9.56 to 3.47
+Still have 72 missing dates 
+Also still have 130 missing regions
+
+Section 3 - Derived Columns
+Three new columns:
+Revenue: unit price * quantity sold
+Month: used to identify monthly trends
+Quarter: used to compare quarterly preformance
+
+dataset increased by three Columns
+Rows: unchanged
+
+Section 4 - Descriptive Summary
+ Total revenuefor regions: 1,980,941.38
+
+Revenue by region:
+North: $620,0777.10
+South:$555,331.80
+East:$453,649.64
+West:$351,882.84
+
+Highest revenue region: South
+Lowest revenue region: East
+Difference: $268,194.26
+
+Still 130 records have missing regions
+
+Section 5 - buisness question 1
+Question: Which product Category generates the most total revenue?
+Electronics generated the most total revenue at $835,392.06.
+
+The lowest rrevenue category was toys at $49,285.44.
+
+
+Percentage of overall revenue: 41.04
+
+
+Chart: q1_category_revenue.png
+
+Chart justification:
+A horizontal bar chart makes it easier to compare
+revenue across product categories.
+
+Business implication:
+Electronics appears to be the companys strongest sales category.
+so managers may want to to focus on specifically on elctronics with inventory and promotion of electornics.
